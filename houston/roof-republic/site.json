@@ -1,0 +1,353 @@
+{
+  "preset": "roofer.en",
+  "lang": "en",
+  "locale": "en-US",
+  "name": "Roof Republic",
+  "short": "Roof Republic",
+  "city": "Houston",
+  "cityLine": "Houston",
+  "phone": "+1 346-462-0989",
+  "phoneHref": "+13464620989",
+  "email": "",
+  "address": "27351 Blueberry Hill Dr #51",
+  "website": "https://roofrepublicinc.com/",
+  "mapsUrl": "https://www.google.com/maps/place/Roof+Republic+Inc/data=!4m7!3m6!1s0x6c61e21706866a17:0x9170bfd9b46dcdec!8m2!3d30.1650245!4d-95.4408265!16s%2Fg%2F11s1rr27s5!19sChIJF2qGBhfiYWwR7M1ttNm_cJE?authuser=0&hl=en&g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD&rclk=1",
+  "rating": 4.9,
+  "reviews": 102,
+  "tld": "com",
+  "particle": "drop",
+  "colors": {
+    "primary": "#323F67",
+    "primaryDark": "#252E4C",
+    "primaryLight": "#8E95AB",
+    "glow": "#8090C1",
+    "onPrimary": "#FFFFFF",
+    "accent": "#C68A35",
+    "accentDark": "#A6742C",
+    "background": "#F9F9F9",
+    "deep": "#11171E",
+    "tint1": "#EFF0F3",
+    "tint2": "#E0E2E8",
+    "tint3": "#D2D5DE"
+  },
+  "brandSource": "manual",
+  "logo": {
+    "type": "image",
+    "src": "./logo.webp",
+    "icon": "HardHat"
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=crop&w=2400&q=80",
+    "steps": [
+      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1763665814657-919dac53ea26?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  "copy": {
+    "cta": "Get a quote",
+    "heroAlt": "Roofing work by Roof Republic",
+    "ratingChip": "4.9 · 102 Google reviews",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "about": "Why us",
+      "process": "Process",
+      "contact": "Contact"
+    },
+    "features": {
+      "eyebrow": "What we do best",
+      "title": "Three specialties.",
+      "titleItalic": "One standard."
+    },
+    "pillars": {
+      "eyebrow": "By the numbers",
+      "title": "The numbers behind",
+      "titleItalic": "the trust.",
+      "text": "Not marketing. Just what Houston customers say about Roof Republic, and how we work every single day."
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "Three steps.",
+      "titleItalic": "No surprises.",
+      "badge": "Roof Republic Protocol",
+      "stepLabel": "Step"
+    },
+    "services": {
+      "eyebrow": "Everything we do",
+      "title": "The full toolbox,",
+      "titleItalic": "under one roof.",
+      "text": "Jobs of every size for homes and businesses across Houston and the surrounding area."
+    },
+    "trust": {
+      "eyebrow": "Why people trust us",
+      "title": "More than a quote."
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "How can we",
+      "titleItalic": "help?",
+      "text": "Leave your details and we'll get back to you as fast as possible to talk through your job.",
+      "callLabel": "Call us directly",
+      "mailLabel": "Email us",
+      "areaLabel": "Service area",
+      "area": "Houston & surrounding area",
+      "privacyTitle": "Your data is safe",
+      "privacyText": "We only contact you about your request and store your details securely. No third-party marketing, ever.",
+      "fields": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "zip": "ZIP code",
+        "message": "Your message",
+        "messagePlaceholder": "Briefly describe the job or what you need..."
+      },
+      "uploadTitle": "Attach photos of the job",
+      "uploadHint": "Click or drag files here (max 5 images)",
+      "formNote": "We reply as fast as we can. Fields marked * are required.",
+      "submit": "Send request",
+      "sending": "Sending...",
+      "sentTitle": "Thanks for reaching out",
+      "sentText": "We'll get back to you shortly to talk through your job."
+    },
+    "footer": {
+      "servicesTitle": "Services",
+      "companyTitle": "Company",
+      "contactTitle": "Contact",
+      "status": "Open for jobs · Houston",
+      "text": "Roof Republic, based in Houston and serving the whole area.",
+      "title": "One call.",
+      "titleItalic": "Dry roof.",
+      "about": "Roof Republic is a local roofing contractor handling repairs, full replacements, gutters and storm damage in Houston."
+    },
+    "legal": {
+      "privacy": {
+        "title": "Privacy policy",
+        "body": [
+          "Roof Republic only collects the personal information you choose to send us through the contact form or by phone and email: typically your name, contact details, address and a description of the job.",
+          "We use this information solely to answer your request, prepare a quote and carry out the work. We never sell your data or share it with third parties for marketing.",
+          "Information is stored securely and deleted when it is no longer needed for the job, invoicing or legal record keeping.",
+          "You can ask to see, correct or delete your information at any time by contacting us."
+        ]
+      },
+      "terms": {
+        "title": "Terms",
+        "body": [
+          "All quotes from Roof Republic are free and non-binding until accepted in writing. Prices include labor and materials as specified in the quote.",
+          "Work is carried out by qualified professionals according to current regulations and industry standards.",
+          "Payment terms are stated on the invoice. Any additional work outside the agreed scope is always agreed with you before it starts.",
+          "If something isn't right, contact us and we'll make it right."
+        ]
+      }
+    },
+    "heroLine1": "A roof you never think about.",
+    "heroLine2": "Built right.",
+    "heroText": "Roof repairs, replacements and gutters for homes and businesses across Houston.",
+    "heroTextStrong": "Free inspection, honest advice."
+  },
+  "features": [
+    {
+      "eyebrow": "01 / Expertise",
+      "heading": "Roof replacement",
+      "sub": "Built to last",
+      "text": "Full tear-offs and new roofs with quality materials, proper ventilation and a clean site when we are done."
+    },
+    {
+      "eyebrow": "02 / On call",
+      "heading": "Leaks & storm damage",
+      "sub": "Fast response",
+      "text": "Leaks and storm damage get worse every day. We tarp, repair and help with your insurance claim."
+    },
+    {
+      "eyebrow": "03 / Upkeep",
+      "heading": "Gutters & repairs",
+      "sub": "Small fixes, big savings",
+      "text": "Gutters, flashing and shingle repairs that stop small problems before they turn expensive."
+    }
+  ],
+  "shuffler": [
+    {
+      "tag": "Flashing",
+      "label": "Chimney + valley reseal",
+      "metric": "1 day"
+    },
+    {
+      "tag": "Roof",
+      "label": "Full shingle replacement",
+      "metric": "30 yr"
+    },
+    {
+      "tag": "Repair",
+      "label": "Leak trace + fix",
+      "metric": "1 wk"
+    }
+  ],
+  "monitor": {
+    "title": "Storm line",
+    "today": "today",
+    "statuses": [
+      {
+        "text": "Roof sealed · all dry",
+        "label": "Stable",
+        "tone": "emerald"
+      },
+      {
+        "text": "Leak reported · attic",
+        "label": "Urgent",
+        "tone": "accent"
+      },
+      {
+        "text": "Crew en route · 20 min",
+        "label": "Response",
+        "tone": "primary"
+      },
+      {
+        "text": "Leak sealed · all dry",
+        "label": "Done",
+        "tone": "emerald"
+      }
+    ]
+  },
+  "scheduler": {
+    "week": "Week 14 · April",
+    "badge": "Booking",
+    "days": [
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S",
+      "S"
+    ],
+    "confirmed": "Booking confirmed",
+    "pick": "Pick a day"
+  },
+  "pillars": [
+    {
+      "n": "01",
+      "title": "Rating",
+      "target": 4.9,
+      "decimals": 1,
+      "suffix": "★",
+      "label": "Google rating",
+      "desc": "Real reviews from real Houston homeowners. That's the standard we work to."
+    },
+    {
+      "n": "02",
+      "title": "Reviews",
+      "target": 102,
+      "suffix": "",
+      "label": "Google reviews",
+      "desc": "Every one is a roof we've fixed or built. Read them, then let us earn yours."
+    },
+    {
+      "n": "03",
+      "title": "Inspection",
+      "target": 100,
+      "suffix": "%",
+      "label": "free inspection",
+      "desc": "We'll get up there, take photos and tell you honestly what your roof needs."
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Free inspection",
+      "tagline": "We look first.",
+      "text": "We inspect your roof, take photos and walk you through exactly what we found, no pressure.",
+      "alt": "Roofer inspecting a roof",
+      "meta": "Step 1 / Inspect",
+      "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "num": "02",
+      "title": "Clear quote",
+      "tagline": "No surprises.",
+      "text": "You get a written quote with materials, timeline and price, plus help with insurance if it's storm damage.",
+      "alt": "Roofers installing tiles",
+      "meta": "Step 2 / Quote",
+      "image": "https://images.unsplash.com/photo-1763665814657-919dac53ea26?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "num": "03",
+      "title": "Build & clean up",
+      "tagline": "Done right.",
+      "text": "Our crew does the work fast and clean, then sweeps the site so you'd never know we were there.",
+      "alt": "Roofers working on a house",
+      "meta": "Step 3 / Build",
+      "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "services": [
+    {
+      "icon": "Home",
+      "title": "Roof replacement",
+      "text": "Complete tear-off and replacement with quality shingles, underlayment and ventilation."
+    },
+    {
+      "icon": "Hammer",
+      "title": "Roof repair",
+      "text": "Missing shingles, leaks, flashing and soft spots repaired before they spread."
+    },
+    {
+      "icon": "Wind",
+      "title": "Storm damage",
+      "text": "Hail and wind damage inspections, emergency tarping and insurance claim help."
+    },
+    {
+      "icon": "Droplets",
+      "title": "Gutters",
+      "text": "Seamless gutters, guards and downspouts that move water away from your home."
+    },
+    {
+      "icon": "Building2",
+      "title": "Commercial roofs",
+      "text": "Flat and low-slope roofing systems for shops, offices and multi-family buildings."
+    },
+    {
+      "icon": "Search",
+      "title": "Inspections",
+      "text": "Free roof inspections with photos for homeowners, buyers and sellers."
+    }
+  ],
+  "badges": [
+    {
+      "icon": "Camera",
+      "title": "Photo reports",
+      "text": "Every inspection comes with photos so you see exactly what we see."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Licensed & insured",
+      "text": "Licensed roofing contractor with full liability coverage on every job."
+    },
+    {
+      "icon": "Award",
+      "title": "Rated by neighbors",
+      "text": "Our reputation in Houston is built one roof and one review at a time."
+    }
+  ],
+  "lead": {
+    "verdict": "Could use a refresh",
+    "opportunity": "6",
+    "problem": "Messy construction-site aerial hero, no reviews up front",
+    "pitch": "Clean finished-roof hero with reviews and clear estimate CTA"
+  },
+  "design": {
+    "hero": "card",
+    "font": "fraunces",
+    "radius": "pill",
+    "order": "standard",
+    "proof": "cards",
+    "process": "stack",
+    "services": "rows",
+    "features": "flip",
+    "trust": "strip",
+    "footer": "giant",
+    "eyebrow": "line",
+    "cta": "sharp",
+    "nav": "bar",
+    "crop": "top"
+  }
+}

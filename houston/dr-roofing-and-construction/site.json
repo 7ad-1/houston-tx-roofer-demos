@@ -1,0 +1,353 @@
+{
+  "preset": "roofer.en",
+  "lang": "en",
+  "locale": "en-US",
+  "name": "DR Roofing and Construction",
+  "short": "DR",
+  "city": "Houston",
+  "cityLine": "Houston",
+  "phone": "+1 281-815-2422",
+  "phoneHref": "+12818152422",
+  "email": "",
+  "address": "18316 Tomball Pkwy",
+  "website": "https://drroofingandconstruction.com/",
+  "mapsUrl": "https://www.google.com/maps/place/DR+Roofing+and+Construction/data=!4m7!3m6!1s0x8640cdb86e43e8c7:0xade89ec97b63885f!8m2!3d29.9662407!4d-95.5534221!16s%2Fg%2F11pcm26f5z!19sChIJx-hDbrjNQIYRX4hje8me6K0?authuser=0&hl=en&g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD&rclk=1",
+  "rating": 4.9,
+  "reviews": 278,
+  "tld": "com",
+  "particle": "leaf",
+  "colors": {
+    "primary": "#32674E",
+    "primaryDark": "#254C39",
+    "primaryLight": "#8EAB9E",
+    "glow": "#50A57D",
+    "onPrimary": "#FFFFFF",
+    "accent": "#C49A3C",
+    "accentDark": "#A58232",
+    "background": "#F9F9F9",
+    "deep": "#11191C",
+    "tint1": "#EFF3F1",
+    "tint2": "#E0E8E4",
+    "tint3": "#D2DED8"
+  },
+  "brandSource": "manual",
+  "logo": {
+    "type": "image",
+    "src": "./logo.png",
+    "icon": "HardHat"
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2400&q=80",
+    "steps": [
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1635424824800-692767998d07?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1574359411659-15573a27fd0c?auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  "copy": {
+    "cta": "Get my free inspection",
+    "heroAlt": "Roofing work by DR Roofing and Construction",
+    "ratingChip": "4.9 · 278 Google reviews",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "about": "Why us",
+      "process": "Process",
+      "contact": "Contact"
+    },
+    "features": {
+      "eyebrow": "What we do best",
+      "title": "What we do best.",
+      "titleItalic": "Done right."
+    },
+    "pillars": {
+      "eyebrow": "By the numbers",
+      "title": "Proof, not",
+      "titleItalic": "promises.",
+      "text": "Not marketing. Just what Houston customers say about DR Roofing and Construction, and how we work every single day."
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "Simple process.",
+      "titleItalic": "No runaround.",
+      "badge": "DR Protocol",
+      "stepLabel": "Step"
+    },
+    "services": {
+      "eyebrow": "Everything we do",
+      "title": "The full toolbox,",
+      "titleItalic": "done right.",
+      "text": "Jobs of every size for homes and businesses across Houston and the surrounding area."
+    },
+    "trust": {
+      "eyebrow": "Why people trust us",
+      "title": "Why neighbors pick us."
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "How can we",
+      "titleItalic": "start?",
+      "text": "Leave your details and we'll get back to you as fast as possible to talk through your job.",
+      "callLabel": "Call us directly",
+      "mailLabel": "Email us",
+      "areaLabel": "Service area",
+      "area": "Houston & surrounding area",
+      "privacyTitle": "Your data is safe",
+      "privacyText": "We only contact you about your request and store your details securely. No third-party marketing, ever.",
+      "fields": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "zip": "ZIP code",
+        "message": "Your message",
+        "messagePlaceholder": "Briefly describe the job or what you need..."
+      },
+      "uploadTitle": "Attach photos of the job",
+      "uploadHint": "Click or drag files here (max 5 images)",
+      "formNote": "We reply as fast as we can. Fields marked * are required.",
+      "submit": "Send request",
+      "sending": "Sending...",
+      "sentTitle": "Thanks for reaching out",
+      "sentText": "We'll get back to you shortly to talk through your job."
+    },
+    "footer": {
+      "servicesTitle": "Services",
+      "companyTitle": "Company",
+      "contactTitle": "Contact",
+      "status": "Taking Houston jobs",
+      "text": "DR Roofing and Construction, based in Houston and serving the whole area.",
+      "title": "Roofs that",
+      "titleItalic": "outlast storms.",
+      "about": "DR Roofing and Construction is a local roofing contractor handling repairs, full replacements, gutters and storm damage in Houston."
+    },
+    "legal": {
+      "privacy": {
+        "title": "Privacy policy",
+        "body": [
+          "DR Roofing and Construction only collects the personal information you choose to send us through the contact form or by phone and email: typically your name, contact details, address and a description of the job.",
+          "We use this information solely to answer your request, prepare a quote and carry out the work. We never sell your data or share it with third parties for marketing.",
+          "Information is stored securely and deleted when it is no longer needed for the job, invoicing or legal record keeping.",
+          "You can ask to see, correct or delete your information at any time by contacting us."
+        ]
+      },
+      "terms": {
+        "title": "Terms",
+        "body": [
+          "All quotes from DR Roofing and Construction are free and non-binding until accepted in writing. Prices include labor and materials as specified in the quote.",
+          "Work is carried out by qualified professionals according to current regulations and industry standards.",
+          "Payment terms are stated on the invoice. Any additional work outside the agreed scope is always agreed with you before it starts.",
+          "If something isn't right, contact us and we'll make it right."
+        ]
+      }
+    },
+    "heroLine1": "Houston roofs that",
+    "heroLine2": "take the storm.",
+    "heroText": "Hail, wind and leak repairs plus full replacements across Houston.",
+    "heroTextStrong": "Free inspection. No pressure."
+  },
+  "features": [
+    {
+      "eyebrow": "01 / Expertise",
+      "heading": "Full replacement",
+      "sub": "Built for storms",
+      "text": "Tear-off to ridge cap: shingles, underlayment, flashing and vents installed to spec."
+    },
+    {
+      "eyebrow": "02 / On call",
+      "heading": "Storm response",
+      "sub": "Same-week tarping",
+      "text": "Hail or wind hit? We secure the roof fast, document damage and handle the paperwork."
+    },
+    {
+      "eyebrow": "03 / Upkeep",
+      "heading": "Gutters & flashing",
+      "sub": "Stop the drip",
+      "text": "Seamless gutters, guards and chimney flashing that move water away from your home."
+    }
+  ],
+  "shuffler": [
+    {
+      "tag": "Insurance",
+      "label": "Claim photo pack",
+      "metric": "Free"
+    },
+    {
+      "tag": "Commercial",
+      "label": "Flat roof coating",
+      "metric": "10 yr"
+    },
+    {
+      "tag": "Gutters",
+      "label": "Seamless gutter install",
+      "metric": "6 in"
+    }
+  ],
+  "monitor": {
+    "title": "Roof watch",
+    "today": "today",
+    "statuses": [
+      {
+        "text": "All slopes dry",
+        "label": "Stable",
+        "tone": "emerald"
+      },
+      {
+        "text": "Drip found · garage",
+        "label": "Urgent",
+        "tone": "accent"
+      },
+      {
+        "text": "Tech assigned · today",
+        "label": "Response",
+        "tone": "primary"
+      },
+      {
+        "text": "Dry again · verified",
+        "label": "Done",
+        "tone": "emerald"
+      }
+    ]
+  },
+  "scheduler": {
+    "week": "Week 14 · April",
+    "badge": "Scheduling",
+    "days": [
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S",
+      "S"
+    ],
+    "confirmed": "Booking confirmed",
+    "pick": "Pick a day"
+  },
+  "pillars": [
+    {
+      "n": "01",
+      "title": "Rating",
+      "target": 4.9,
+      "decimals": 1,
+      "suffix": "★",
+      "label": "Google rating",
+      "desc": "Real reviews from real Houston homeowners. That's the standard we work to."
+    },
+    {
+      "n": "02",
+      "title": "Reviews",
+      "target": 278,
+      "suffix": "",
+      "label": "Google reviews",
+      "desc": "Every one is a roof we've fixed or built. Read them, then let us earn yours."
+    },
+    {
+      "n": "03",
+      "title": "Inspection",
+      "target": 100,
+      "suffix": "%",
+      "label": "free inspection",
+      "desc": "We'll get up there, take photos and tell you honestly what your roof needs."
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Free inspection",
+      "tagline": "We look first.",
+      "text": "We inspect your roof, take photos and walk you through exactly what we found, no pressure.",
+      "alt": "Roofer inspecting a roof",
+      "meta": "Step 1 / Inspect",
+      "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "num": "02",
+      "title": "Clear quote",
+      "tagline": "No surprises.",
+      "text": "You get a written quote with materials, timeline and price, plus help with insurance if it's storm damage.",
+      "alt": "Roofers installing tiles",
+      "meta": "Step 2 / Quote",
+      "image": "https://images.unsplash.com/photo-1635424824800-692767998d07?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "num": "03",
+      "title": "Build & clean up",
+      "tagline": "Done right.",
+      "text": "Our crew does the work fast and clean, then sweeps the site so you'd never know we were there.",
+      "alt": "Roofers working on a house",
+      "meta": "Step 3 / Build",
+      "image": "https://images.unsplash.com/photo-1574359411659-15573a27fd0c?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "services": [
+    {
+      "icon": "Droplets",
+      "title": "Gutters",
+      "text": "Seamless gutters, guards and downspouts that move water away from your home."
+    },
+    {
+      "icon": "Building2",
+      "title": "Commercial roofs",
+      "text": "Flat and low-slope roofing systems for shops, offices and multi-family buildings."
+    },
+    {
+      "icon": "Search",
+      "title": "Inspections",
+      "text": "Free roof inspections with photos for homeowners, buyers and sellers."
+    },
+    {
+      "icon": "Home",
+      "title": "Roof replacement",
+      "text": "Complete tear-off and replacement with quality shingles, underlayment and ventilation."
+    },
+    {
+      "icon": "Hammer",
+      "title": "Roof repair",
+      "text": "Missing shingles, leaks, flashing and soft spots repaired before they spread."
+    },
+    {
+      "icon": "Wind",
+      "title": "Storm damage",
+      "text": "Hail and wind damage inspections, emergency tarping and insurance claim help."
+    }
+  ],
+  "badges": [
+    {
+      "icon": "ShieldCheck",
+      "title": "Licensed & insured",
+      "text": "Licensed roofing contractor with full liability coverage on every job."
+    },
+    {
+      "icon": "Award",
+      "title": "Rated by neighbors",
+      "text": "Our reputation in Houston is built one roof and one review at a time."
+    },
+    {
+      "icon": "BadgeCheck",
+      "title": "Workmanship warranty",
+      "text": "We stand behind our work long after the crew has packed up."
+    }
+  ],
+  "lead": {
+    "verdict": "Looks old",
+    "opportunity": "8",
+    "problem": "Beveled 2010s headline text, 2022 copyright, broken images, legacy code",
+    "pitch": "With 278 reviews you are a top Houston roofer, but beveled 2010s headlines and broken images say otherwise — a rebuild fixes that in weeks."
+  },
+  "design": {
+    "hero": "banner",
+    "font": "editorial",
+    "radius": "pill",
+    "order": "process",
+    "proof": "list",
+    "process": "timeline",
+    "services": "light",
+    "features": "standard",
+    "trust": "cards",
+    "footer": "compact",
+    "eyebrow": "pill",
+    "cta": "sharp",
+    "nav": "pill",
+    "crop": "bottom"
+  }
+}

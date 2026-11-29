@@ -1,0 +1,352 @@
+{
+  "preset": "roofer.en",
+  "lang": "en",
+  "locale": "en-US",
+  "name": "Lone Star Roofing Company Katy",
+  "short": "Lone Star",
+  "city": "Houston",
+  "cityLine": "Houston",
+  "phone": "+1 832-906-7710",
+  "phoneHref": "+18329067710",
+  "email": "",
+  "address": "430 S Mason Rd #1030",
+  "website": "",
+  "mapsUrl": "https://www.google.com/maps/place/Lone+Star+Roofing+Company+Katy/data=!4m7!3m6!1s0x8641274aba5fa67d:0x9fbc9dfbb30febd5!8m2!3d29.7782467!4d-95.7531051!16s%2Fg%2F11fjv_2x6c!19sChIJfaZfukonQYYR1esPs_udvJ8?authuser=0&hl=en&g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD&rclk=1",
+  "rating": 5,
+  "reviews": 1,
+  "tld": "com",
+  "particle": "spark",
+  "colors": {
+    "primary": "#326749",
+    "primaryDark": "#254C36",
+    "primaryLight": "#8EAB9B",
+    "glow": "#50A575",
+    "onPrimary": "#FFFFFF",
+    "accent": "#B98A2F",
+    "accentDark": "#987227",
+    "background": "#F9F9F9",
+    "deep": "#11191C",
+    "tint1": "#EFF3F0",
+    "tint2": "#E0E8E4",
+    "tint3": "#D2DED7"
+  },
+  "brandSource": "manual",
+  "logo": {
+    "type": "icon",
+    "icon": "Home"
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=crop&w=2400&q=80",
+    "steps": [
+      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1763665814657-919dac53ea26?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  "copy": {
+    "cta": "Get a quote",
+    "heroAlt": "Roofing work by Lone Star Roofing Company Katy",
+    "ratingChip": "5.0 · 1 Google reviews",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "about": "Why us",
+      "process": "Process",
+      "contact": "Contact"
+    },
+    "features": {
+      "eyebrow": "What we do best",
+      "title": "What we do best.",
+      "titleItalic": "Done right."
+    },
+    "pillars": {
+      "eyebrow": "By the numbers",
+      "title": "Proof, not",
+      "titleItalic": "promises.",
+      "text": "Not marketing. Just what Houston customers say about Lone Star Roofing Company Katy, and how we work every single day."
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "Simple process.",
+      "titleItalic": "No runaround.",
+      "badge": "Lone Star Protocol",
+      "stepLabel": "Step"
+    },
+    "services": {
+      "eyebrow": "Everything we do",
+      "title": "The full toolbox,",
+      "titleItalic": "done right.",
+      "text": "Jobs of every size for homes and businesses across Houston and the surrounding area."
+    },
+    "trust": {
+      "eyebrow": "Why people trust us",
+      "title": "Why neighbors pick us."
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "How can we",
+      "titleItalic": "start?",
+      "text": "Leave your details and we'll get back to you as fast as possible to talk through your job.",
+      "callLabel": "Call us directly",
+      "mailLabel": "Email us",
+      "areaLabel": "Service area",
+      "area": "Houston & surrounding area",
+      "privacyTitle": "Your data is safe",
+      "privacyText": "We only contact you about your request and store your details securely. No third-party marketing, ever.",
+      "fields": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "zip": "ZIP code",
+        "message": "Your message",
+        "messagePlaceholder": "Briefly describe the job or what you need..."
+      },
+      "uploadTitle": "Attach photos of the job",
+      "uploadHint": "Click or drag files here (max 5 images)",
+      "formNote": "We reply as fast as we can. Fields marked * are required.",
+      "submit": "Send request",
+      "sending": "Sending...",
+      "sentTitle": "Thanks for reaching out",
+      "sentText": "We'll get back to you shortly to talk through your job."
+    },
+    "footer": {
+      "servicesTitle": "Services",
+      "companyTitle": "Company",
+      "contactTitle": "Contact",
+      "status": "Open for jobs · Houston",
+      "text": "Lone Star Roofing Company Katy, based in Houston and serving the whole area.",
+      "title": "One call.",
+      "titleItalic": "Dry roof.",
+      "about": "Lone Star Roofing Company Katy is a local roofing contractor handling repairs, full replacements, gutters and storm damage in Houston."
+    },
+    "legal": {
+      "privacy": {
+        "title": "Privacy policy",
+        "body": [
+          "Lone Star Roofing Company Katy only collects the personal information you choose to send us through the contact form or by phone and email: typically your name, contact details, address and a description of the job.",
+          "We use this information solely to answer your request, prepare a quote and carry out the work. We never sell your data or share it with third parties for marketing.",
+          "Information is stored securely and deleted when it is no longer needed for the job, invoicing or legal record keeping.",
+          "You can ask to see, correct or delete your information at any time by contacting us."
+        ]
+      },
+      "terms": {
+        "title": "Terms",
+        "body": [
+          "All quotes from Lone Star Roofing Company Katy are free and non-binding until accepted in writing. Prices include labor and materials as specified in the quote.",
+          "Work is carried out by qualified professionals according to current regulations and industry standards.",
+          "Payment terms are stated on the invoice. Any additional work outside the agreed scope is always agreed with you before it starts.",
+          "If something isn't right, contact us and we'll make it right."
+        ]
+      }
+    },
+    "heroLine1": "Storm damage?",
+    "heroLine2": "We handle it all.",
+    "heroText": "Repairs, gutters and full tear-offs for homes across Houston.",
+    "heroTextStrong": "Free inspection, honest advice."
+  },
+  "features": [
+    {
+      "eyebrow": "01 / Expertise",
+      "heading": "Full replacement",
+      "sub": "Built for storms",
+      "text": "Tear-off to ridge cap: shingles, underlayment, flashing and vents installed to spec."
+    },
+    {
+      "eyebrow": "02 / On call",
+      "heading": "Storm response",
+      "sub": "Same-week tarping",
+      "text": "Hail or wind hit? We secure the roof fast, document damage and handle the paperwork."
+    },
+    {
+      "eyebrow": "03 / Upkeep",
+      "heading": "Gutters & flashing",
+      "sub": "Stop the drip",
+      "text": "Seamless gutters, guards and chimney flashing that move water away from your home."
+    }
+  ],
+  "shuffler": [
+    {
+      "tag": "Insurance",
+      "label": "Claim photo pack",
+      "metric": "Free"
+    },
+    {
+      "tag": "Commercial",
+      "label": "Flat roof coating",
+      "metric": "10 yr"
+    },
+    {
+      "tag": "Gutters",
+      "label": "Seamless gutter install",
+      "metric": "6 in"
+    }
+  ],
+  "monitor": {
+    "title": "Storm line",
+    "today": "today",
+    "statuses": [
+      {
+        "text": "Roof sealed · all dry",
+        "label": "Stable",
+        "tone": "emerald"
+      },
+      {
+        "text": "Leak reported · attic",
+        "label": "Urgent",
+        "tone": "accent"
+      },
+      {
+        "text": "Crew en route · 20 min",
+        "label": "Response",
+        "tone": "primary"
+      },
+      {
+        "text": "Leak sealed · all dry",
+        "label": "Done",
+        "tone": "emerald"
+      }
+    ]
+  },
+  "scheduler": {
+    "week": "Week 14 · April",
+    "badge": "Scheduling",
+    "days": [
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S",
+      "S"
+    ],
+    "confirmed": "Booking confirmed",
+    "pick": "Pick a day"
+  },
+  "pillars": [
+    {
+      "n": "01",
+      "title": "Rating",
+      "target": 5,
+      "decimals": 1,
+      "suffix": "★",
+      "label": "Google rating",
+      "desc": "Real reviews from real Houston homeowners. That's the standard we work to."
+    },
+    {
+      "n": "02",
+      "title": "Reviews",
+      "target": 1,
+      "suffix": "",
+      "label": "Google reviews",
+      "desc": "Every one is a roof we've fixed or built. Read them, then let us earn yours."
+    },
+    {
+      "n": "03",
+      "title": "Inspection",
+      "target": 100,
+      "suffix": "%",
+      "label": "free inspection",
+      "desc": "We'll get up there, take photos and tell you honestly what your roof needs."
+    }
+  ],
+  "steps": [
+    {
+      "num": "01",
+      "title": "Free inspection",
+      "tagline": "We look first.",
+      "text": "We inspect your roof, take photos and walk you through exactly what we found, no pressure.",
+      "alt": "Roofer inspecting a roof",
+      "meta": "Step 1 / Inspect",
+      "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "num": "02",
+      "title": "Clear quote",
+      "tagline": "No surprises.",
+      "text": "You get a written quote with materials, timeline and price, plus help with insurance if it's storm damage.",
+      "alt": "Roofers installing tiles",
+      "meta": "Step 2 / Quote",
+      "image": "https://images.unsplash.com/photo-1763665814657-919dac53ea26?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "num": "03",
+      "title": "Build & clean up",
+      "tagline": "Done right.",
+      "text": "Our crew does the work fast and clean, then sweeps the site so you'd never know we were there.",
+      "alt": "Roofers working on a house",
+      "meta": "Step 3 / Build",
+      "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "services": [
+    {
+      "icon": "Home",
+      "title": "Roof replacement",
+      "text": "Complete tear-off and replacement with quality shingles, underlayment and ventilation."
+    },
+    {
+      "icon": "Hammer",
+      "title": "Roof repair",
+      "text": "Missing shingles, leaks, flashing and soft spots repaired before they spread."
+    },
+    {
+      "icon": "Wind",
+      "title": "Storm damage",
+      "text": "Hail and wind damage inspections, emergency tarping and insurance claim help."
+    },
+    {
+      "icon": "Droplets",
+      "title": "Gutters",
+      "text": "Seamless gutters, guards and downspouts that move water away from your home."
+    },
+    {
+      "icon": "Building2",
+      "title": "Commercial roofs",
+      "text": "Flat and low-slope roofing systems for shops, offices and multi-family buildings."
+    },
+    {
+      "icon": "Search",
+      "title": "Inspections",
+      "text": "Free roof inspections with photos for homeowners, buyers and sellers."
+    }
+  ],
+  "badges": [
+    {
+      "icon": "BadgeCheck",
+      "title": "Workmanship warranty",
+      "text": "We stand behind our work long after the crew has packed up."
+    },
+    {
+      "icon": "Clock",
+      "title": "Fast response",
+      "text": "Storm damage gets worse daily. We tarp fast and schedule repairs quickly."
+    },
+    {
+      "icon": "Camera",
+      "title": "Photo reports",
+      "text": "Every inspection comes with photos so you see exactly what we see."
+    }
+  ],
+  "lead": {
+    "verdict": "No website",
+    "opportunity": "7",
+    "problem": "No website listed on Google Maps",
+    "pitch": ""
+  },
+  "design": {
+    "hero": "banner",
+    "font": "sans",
+    "radius": "pill",
+    "order": "process",
+    "proof": "cards",
+    "process": "stack",
+    "services": "light",
+    "features": "flip",
+    "trust": "cards",
+    "footer": "compact",
+    "eyebrow": "tag",
+    "cta": "sharp",
+    "nav": "bar",
+    "crop": "bottom"
+  }
+}
